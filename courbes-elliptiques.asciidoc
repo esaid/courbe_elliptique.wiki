@@ -10,8 +10,11 @@ La commande EllipticCurve permet de créer une courbe elliptique avec beaucoup d
 
 exemple :   
 y^2  = x^3 + a*x + b
+
 a = 1 ; b = 2
+
 sage: EllipticCurve([1,2])
+
 Elliptic Curve defined by y^2  = x^3 + x + 2
 
 
