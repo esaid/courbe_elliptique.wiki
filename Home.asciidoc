@@ -1,0 +1,13 @@
+Welcome to the courbe_elliptique wiki!
+
+https://doc.sagemath.org/html/fr/tutorial/tour_advanced.html[elliptique] : 
+La commande EllipticCurve permet de créer une courbe elliptique avec beaucoup de souplesse :
+
+ y2+a1xy+a3y=x3+a2x2+a4x+a6   s'ecrira alors 
+
+    EllipticCurve([a1, a2, a3, a4, a6])
+
+
+exemple :   sage: EllipticCurve([1,2])
+Elliptic Curve defined by y^2  = x^3 + x + 2
+
